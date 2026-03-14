@@ -1,0 +1,63 @@
+# Prerequisites
+*.d
+
+# Visual Studio Global Items
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+
+# Visual Studio Project Items
+*.user
+*.aps
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# C++ Build Artifacts (Intermediate files)
+*.obj
+*.sbr
+*.pwl
+*.res
+*.pch
+*.idb
+*.pdb
+*.ilk
+*.exp
+*.tlog
+*.lastbuildstate
+*.recipe
+*.iobj
+*.ipdb
+*.log
+RCa*
+
+# Output Binaries
+*.exe
+*.dll
+*.lib
+
+# vcpkg (Manifest mode)
+vcpkg_installed/
+
+# MSBuild / Solution folders (Custom for your structure)
+build/vs2022/x64/
+build/vs2022/Debug/
+build/vs2022/Release/
+build/vs2022/DicomViewerLite/x64/
+
+# Sample Data and Logs
+sample-data/
+logs/
+temp/
+
+# OS Specific Files
+Thumbs.db
+Desktop.ini
+.DS_Store

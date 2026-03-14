@@ -1,0 +1,7 @@
+{
+  "name": "dicom-viewer-lite",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "dcmtk"
+  ]
+}
